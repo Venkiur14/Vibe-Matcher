@@ -1,0 +1,86 @@
+{
+  "method": "tfidf",
+  "runs": [
+    {
+      "query": "energetic urban chic",
+      "results": [
+        {
+          "rank": 1,
+          "name": "Urban Energetic Jacket",
+          "desc": "Bold structured jacket with neon trims, perfect for energetic urban chic nights.",
+          "score": 0.4692643262777659
+        },
+        {
+          "rank": 2,
+          "name": "Streetwear Cargo Pants",
+          "desc": "Utility cargo pants with a relaxed fit\u2014urban, practical and street-ready.",
+          "score": 0.07419737229108102
+        },
+        {
+          "rank": 3,
+          "name": "Indie Denim Jacket",
+          "desc": "Distressed denim with embroidered patches\u2014indie, artsy and rebellious vibes.",
+          "score": 0.0
+        }
+      ],
+      "embed_latency": 0.0013125999830663204,
+      "search_latency": 0.00886549986898899,
+      "fallback": null
+    },
+    {
+      "query": "warm cozy stay-at-home outfit",
+      "results": [
+        {
+          "rank": 1,
+          "name": "Cozy Knit Sweater",
+          "desc": "Chunky knit sweater, soft pastels, ideal for cozy, stay-in vibes.",
+          "score": 0.38802592893786225
+        },
+        {
+          "rank": 2,
+          "name": "Streetwear Cargo Pants",
+          "desc": "Utility cargo pants with a relaxed fit\u2014urban, practical and street-ready.",
+          "score": 0.0
+        },
+        {
+          "rank": 3,
+          "name": "Indie Denim Jacket",
+          "desc": "Distressed denim with embroidered patches\u2014indie, artsy and rebellious vibes.",
+          "score": 0.0
+        }
+      ],
+      "embed_latency": 0.0020389999262988567,
+      "search_latency": 0.01786030037328601,
+      "fallback": {
+        "message": "Low confidence top match. Consider rephrasing or adding tags (e.g., 'boho', 'cozy', 'urban').",
+        "suggestion": "Try: 'warm cozy stay-at-home outfit comfy cozy' or add tags."
+      }
+    },
+    {
+      "query": "festival bohemian flowy dress",
+      "results": [
+        {
+          "rank": 1,
+          "name": "Boho Breeze Dress",
+          "desc": "Flowy maxi dress with earthy tones, tassels and festival-ready bohemian vibes.",
+          "score": 0.4377179702667374
+        },
+        {
+          "rank": 2,
+          "name": "Streetwear Cargo Pants",
+          "desc": "Utility cargo pants with a relaxed fit\u2014urban, practical and street-ready.",
+          "score": 0.0
+        },
+        {
+          "rank": 3,
+          "name": "Indie Denim Jacket",
+          "desc": "Distressed denim with embroidered patches\u2014indie, artsy and rebellious vibes.",
+          "score": 0.0
+        }
+      ],
+      "embed_latency": 0.0011224998161196709,
+      "search_latency": 0.0009228000417351723,
+      "fallback": null
+    }
+  ]
+}
